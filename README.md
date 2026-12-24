@@ -20,7 +20,7 @@ Program ini belum ditandatangani, jadi Windows bisa menampilkan peringatan. Lanj
 
 **Memperbarui:** unduh lagi atau `git pull`, lalu jalankan pemasangnya sekali lagi.
 
-**Tanpa memasang:** jalankan `router-rumah-windows.exe` atau `./router-rumah-linux`. Browser terbuka sendiri ke http://localhost:8080.
+**Tanpa memasang:** jalankan `router-rumah-windows.exe` atau `./router-rumah-linux`. Browser terbuka sendiri ke http://localhost:17670.
 
 **Menghapus:** `pasang-windows.bat hapus` atau `sh pasang-linux.sh hapus`. Di Windows, tutup dulu jendela Router Rumah.
 
