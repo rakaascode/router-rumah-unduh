@@ -1,2 +1,2 @@
-458d6d02f0388801a70f7523ccaa16d620a7cbd938736e9d9d8307a6ef7e11ce  router-rumah-windows.exe
-5061f00f96448226d84e56da62348507950dfac8f78c9dd1c24cae5dcb85ade5  router-rumah-linux
+6d3cd77f2460db1a38755c4978a29a7fe3f7826080a7a623f7bf48f937bd6ca9  router-rumah-windows.exe
+0f351058b2573d248bafbd406ac1c2cb55f4ae178e29406ad81ecd8bf75e7ec2  router-rumah-linux

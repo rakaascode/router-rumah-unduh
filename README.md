@@ -18,6 +18,8 @@ Setelah dipasang, program menyala otomatis setiap masuk ke komputer. Klik ikonny
 
 Program ini belum ditandatangani, jadi Windows bisa menampilkan peringatan. Lanjutkan lewat **More info > Run anyway** hanya kalau kamu mengunduhnya dari halaman ini.
 
+**Memperbarui:** unduh lagi atau `git pull`, lalu jalankan pemasangnya sekali lagi.
+
 **Tanpa memasang:** jalankan `router-rumah-windows.exe` atau `./router-rumah-linux`. Browser terbuka sendiri ke http://localhost:8080.
 
 **Menghapus:** `pasang-windows.bat hapus` atau `sh pasang-linux.sh hapus`. Di Windows, tutup dulu jendela Router Rumah.
@@ -29,6 +31,7 @@ Laptop harus tersambung ke WiFi rumah. Login memakai akun router di 192.168.1.1,
 - Melihat, memberi nama, dan memblokir perangkat
 - Mengatur jam internet, jeda, dan bonus waktu per orang
 - Mengganti nama dan password WiFi, termasuk WiFi tamu
+- Mengganti password akun router
 - Melihat pemakaian tiap perangkat dan riwayat internet lemot
 
 ## Penting
