@@ -32,6 +32,7 @@ Laptop harus tersambung ke WiFi rumah. Login memakai akun router di 192.168.1.1,
 - Mengatur jam internet, jeda, dan bonus waktu per orang
 - Mengganti nama dan password WiFi, termasuk WiFi tamu
 - Mengganti password akun router
+- Mengetes kecepatan internet dan membandingkannya dengan paketmu
 - Melihat pemakaian tiap perangkat dan riwayat internet lemot
 
 ## Penting
@@ -39,7 +40,7 @@ Laptop harus tersambung ke WiFi rumah. Login memakai akun router di 192.168.1.1,
 - Pakai hanya di router milikmu sendiri.
 - Baru diuji di ZTE F670L dengan firmware V9.0.11P2N34. Tipe atau firmware lain mungkin tidak jalan.
 - Password router tidak ditulis ke disk. Password hanya diingat selama program menyala, supaya bisa login ulang sendiri. Nama perangkat dan riwayat disimpan di laptop ini saja.
-- Program menghubungi GitHub untuk mengecek versi baru, serta 1.1.1.1 dan 8.8.8.8 untuk mengecek internet. Data router tidak dikirim ke mana pun.
+- Program menghubungi GitHub untuk mengecek versi baru, serta 1.1.1.1 dan 8.8.8.8 untuk mengecek internet. Tes kecepatan memakai server Cloudflare, hanya saat kamu mengklik tombolnya. Data router tidak dikirim ke mana pun.
 - Aplikasi tidak resmi dan tidak berafiliasi dengan ZTE atau penyedia internet.
 
 Keaslian berkas bisa dicek dengan `SHA256SUMS.txt`. Lisensi komponen ada di `LISENSI-PIHAK-KETIGA.txt`.
