@@ -14,7 +14,7 @@ unit="${XDG_CONFIG_HOME:-$HOME/.config}/systemd/user/router-rumah.service"
 
 if [ "${1:-}" = hapus ]; then
 	systemctl --user disable --now router-rumah 2>/dev/null || true
-	rm -f "$bin" "$menu" "$ikon" "$unit"
+	rm -f "$bin" "$bin.lama" "$menu" "$ikon" "$unit"
 	systemctl --user daemon-reload
 	echo "Router Rumah dihapus. Nama perangkat dan riwayat di ~/.config/router-rumah dibiarkan."
 	exit 0

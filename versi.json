@@ -1,0 +1,8 @@
+{
+  "versi": "1.3.0",
+  "catatan": "Login ulang otomatis dan tombol Perbarui.",
+  "berkas": {
+    "windows-amd64": {"nama": "router-rumah-windows.exe", "sha256": "438970bf13006adedcf164cc878aef4736117c2c6ee33481e04581e29859614a"},
+    "linux-amd64": {"nama": "router-rumah-linux", "sha256": "6e59720b9039af6668b404adce2871dac4711deb3fb2bcae23f753fc29ad4a45"}
+  }
+}

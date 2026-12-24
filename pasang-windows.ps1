@@ -18,7 +18,7 @@ if (Get-Process -Name 'router-rumah', 'router-rumah-windows' -ErrorAction Silent
 
 if ($Aksi -eq 'hapus') {
     foreach ($p in $pintasan.Values) { if (Test-Path $p) { Remove-Item $p } }
-    foreach ($f in @($exe, $ikon)) { if (Test-Path $f) { Remove-Item $f } }
+    foreach ($f in @($exe, "$exe.lama", $ikon)) { if (Test-Path $f) { Remove-Item $f } }
     Write-Host 'Router Rumah dihapus. Nama perangkat dan riwayat di %AppData%\router-rumah dibiarkan.'
     exit 0
 }

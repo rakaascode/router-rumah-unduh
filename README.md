@@ -18,7 +18,7 @@ Setelah dipasang, program menyala otomatis setiap masuk ke komputer. Klik ikonny
 
 Program ini belum ditandatangani, jadi Windows bisa menampilkan peringatan. Lanjutkan lewat **More info > Run anyway** hanya kalau kamu mengunduhnya dari halaman ini.
 
-**Memperbarui:** unduh lagi atau `git pull`, lalu jalankan pemasangnya sekali lagi.
+**Memperbarui:** kalau ada versi baru, pemberitahuannya muncul di halaman Rumah. Klik **Perbarui sekarang**. Dari versi sebelum 1.3.0, unduh lagi dan jalankan pemasangnya sekali lagi.
 
 **Tanpa memasang:** jalankan `router-rumah-windows.exe` atau `./router-rumah-linux`. Browser terbuka sendiri ke http://localhost:17670.
 
@@ -38,7 +38,8 @@ Laptop harus tersambung ke WiFi rumah. Login memakai akun router di 192.168.1.1,
 
 - Pakai hanya di router milikmu sendiri.
 - Baru diuji di ZTE F670L dengan firmware V9.0.11P2N34. Tipe atau firmware lain mungkin tidak jalan.
-- Password router tidak disimpan. Nama perangkat dan riwayat disimpan di laptop ini saja.
+- Password router tidak ditulis ke disk. Password hanya diingat selama program menyala, supaya bisa login ulang sendiri. Nama perangkat dan riwayat disimpan di laptop ini saja.
+- Program menghubungi GitHub untuk mengecek versi baru, serta 1.1.1.1 dan 8.8.8.8 untuk mengecek internet. Data router tidak dikirim ke mana pun.
 - Aplikasi tidak resmi dan tidak berafiliasi dengan ZTE atau penyedia internet.
 
 Keaslian berkas bisa dicek dengan `SHA256SUMS.txt`. Lisensi komponen ada di `LISENSI-PIHAK-KETIGA.txt`.
