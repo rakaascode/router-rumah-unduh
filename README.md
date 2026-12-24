@@ -2,19 +2,25 @@
 
 Tampilan sederhana berbahasa Indonesia untuk mengatur router WiFi rumah **ZTE F670L**. Program berjalan di laptop sendiri, tidak lewat server mana pun.
 
-## Unduh
+## Memasang
 
-- [Windows](https://github.com/rakaascode/router-rumah-unduh/raw/main/router-rumah-windows.exe)
-- [Linux](https://github.com/rakaascode/router-rumah-unduh/raw/main/router-rumah-linux)
+Unduh semuanya lewat tombol **Code > Download ZIP**, lalu ekstrak. Bisa juga dengan `git clone`.
 
-## Cara memakai
+**Windows:** klik dua kali `pasang-windows.bat`. Ikon Router Rumah muncul di Desktop dan menu Start.
 
-**Windows:** jalankan `router-rumah-windows.exe`, lalu buka http://localhost:8080. Program ini belum ditandatangani, jadi Windows bisa menampilkan peringatan. Pilih **More info > Run anyway** hanya kalau kamu mengunduhnya dari halaman ini.
+**Linux:** buka terminal di folder ini, lalu jalankan
 
-**Linux:**
+    sh pasang-linux.sh
 
-    chmod +x router-rumah-linux
-    ./router-rumah-linux
+Router Rumah muncul di daftar aplikasi.
+
+Setelah dipasang, program menyala otomatis setiap masuk ke komputer. Klik ikonnya untuk membuka halamannya di browser. Pemasangan hanya untuk akunmu, tanpa hak administrator.
+
+Program ini belum ditandatangani, jadi Windows bisa menampilkan peringatan. Lanjutkan lewat **More info > Run anyway** hanya kalau kamu mengunduhnya dari halaman ini.
+
+**Tanpa memasang:** jalankan `router-rumah-windows.exe` atau `./router-rumah-linux`. Browser terbuka sendiri ke http://localhost:8080.
+
+**Menghapus:** `pasang-windows.bat hapus` atau `sh pasang-linux.sh hapus`. Di Windows, tutup dulu jendela Router Rumah.
 
 Laptop harus tersambung ke WiFi rumah. Login memakai akun router di 192.168.1.1, bukan password WiFi.
 
